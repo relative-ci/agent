@@ -43,7 +43,6 @@ function getEntryFileNames(prefix) {
 
 export default defineConfig([
   {
-    context: CONTEXT,
     input: INPUT,
     output: {
       dir: OUTPUT_DIR,
@@ -73,7 +72,6 @@ export default defineConfig([
     ],
   },
   {
-    context: CONTEXT,
     input: INPUT,
     output: {
       dir: OUTPUT_DIR,
