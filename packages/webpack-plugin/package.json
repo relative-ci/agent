@@ -68,7 +68,7 @@
     "rollup-plugin-node-externals": "9.0.3",
     "typescript": "5.9.3",
     "vitest": "5.1.2",
-    "webpack": "5.113.0"
+    "webpack": "5.114.4"
   },
   "dependencies": {
     "@relative-ci/core": "6.0.0",
