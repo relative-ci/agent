@@ -74,7 +74,7 @@
     "prettier": "3.10.3",
     "rimraf": "6.1.7",
     "typescript-eslint": "8.77.0",
-    "tsx": "4.23.16",
+    "tsx": "4.23.18",
     "verdaccio": "6.10.6",
     "vitest": "5.1.2"
   },
